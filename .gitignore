@@ -1,0 +1,38 @@
+# Credenciais e variáveis de ambiente (nunca versionar)
+.env
+.env.*
+!.env.example
+
+# Conectores corporativos e documentos internos
+_utils/
+docs/*.docx
+docs/*.pptx
+
+# Scripts SQL com referências diretas a servidores internos (usar sql/etl_painel_longitudinal.sql)
+sql/tb_modeloPreditivo_evasao_*.sql
+
+# Dados brutos, processados, exportações com dados individuais/financeiros e histórico legado
+archive/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+exports/powerbi/*
+!exports/powerbi/.gitkeep
+exports/tables/*
+!exports/tables/.gitkeep
+reports/figures/*
+!reports/figures/.gitkeep
+
+# Cache Python, Jupyter e IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.vscode/
+
+# Arquivos temporários do Office e Windows
+~$*.docx
+~$*.xlsx
+Thumbs.db
+Desktop.ini
