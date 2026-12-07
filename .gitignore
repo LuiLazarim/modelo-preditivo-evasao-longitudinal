@@ -3,10 +3,8 @@
 .env.*
 !.env.example
 
-# Conectores corporativos e documentos internos
+# Conectores corporativos
 _utils/
-docs/*.docx
-docs/*.pptx
 
 # Scripts SQL com referências diretas a servidores internos (usar sql/etl_painel_longitudinal.sql)
 sql/tb_modeloPreditivo_evasao_*.sql
@@ -21,8 +19,7 @@ exports/powerbi/*
 !exports/powerbi/.gitkeep
 exports/tables/*
 !exports/tables/.gitkeep
-reports/figures/*
-!reports/figures/.gitkeep
+# Gráficos gerados em reports/figures/ são versionados para documentação e apresentações
 
 # Cache Python, Jupyter e IDE
 __pycache__/
